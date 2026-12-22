@@ -1,5 +1,5 @@
 
-import { useState, useMemo } from 'react'
+import { useState } from 'react'
 import '../componentDesign/currencyDesign.css'
 
 function CurrencyComponent() {
@@ -10,16 +10,6 @@ function CurrencyComponent() {
     const [message, setMessage] = useState('')
     const [loading, setLoading] = useState(false)
 
-    const convertedAmount = useMemo(() => {
-        if (!result) {
-            return null
-        }
-
-        return Number(
-            (Number(amount) * result.exchangeRate).toFixed(2)
-        )
-    }, [amount, result])
-
     const convertCurrency = async (e) => {
         e.preventDefault()
 
@@ -29,7 +19,7 @@ function CurrencyComponent() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/currency/convert?amount=${amount}&from=${from}&to=${to}`
+                `http://localhost:5000/api/currency/convert?amount=${encodeURIComponent(amount)}&from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}`
             )
 
             const data = await response.json()
@@ -98,10 +88,20 @@ function CurrencyComponent() {
 
             {result && (
                 <div className="currency-result">
-                    <h3>{convertedAmount} {to}</h3>
-                    <p>Exchange Rate: {result.exchangeRate}</p>
+                    <h3>
+                        {result.convertedAmount} {result.to}
+                    </h3>
+
+                    <p>
+                        {result.amount} {result.from} = {result.convertedAmount} {result.to}
+                    </p>
+
+                    <p>Exchange Rate: {result.rate}</p>
                     <p>Rate Date: {result.date}</p>
-                    <p>Rate Source: {result.source}</p>
+
+                    {result.stale && (
+                        <p>Using previously cached exchange rates.</p>
+                    )}
                 </div>
             )}
         </section>

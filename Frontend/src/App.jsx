@@ -34,7 +34,6 @@ function HomePage() {
       <BookingComponent />
       <ReviewComponent />
       <WishlistComponent />
-      <ItineraryPDFComponent />
       <AdminDashboardComponent />
     </>
   )

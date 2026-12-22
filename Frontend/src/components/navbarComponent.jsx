@@ -1,3 +1,4 @@
+
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import LanguageButton from '../language/LanguageButton'
@@ -14,6 +15,7 @@ function NavbarComponent() {
 
             <ul className="navbar-links">
                 <li><Link to="/">{t('home')}</Link></li>
+                <li><Link to="/itinerary">Itinerary</Link></li>
             </ul>
 
             <div className="navbar-buttons">

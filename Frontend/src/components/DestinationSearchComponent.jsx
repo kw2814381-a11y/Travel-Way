@@ -9,6 +9,9 @@ function DestinationSearchComponent() {
     const [locationLoading, setLocationLoading] = useState(false)
     const [locationError, setLocationError] = useState('')
 
+    const getDestinationKey = (destination) =>
+        destination._id || `${destination.name}-${destination.country}`
+
     const handleSearch = async (value) => {
         setSearch(value)
 
@@ -117,7 +120,7 @@ function DestinationSearchComponent() {
                     {suggestions.length > 0 && (
                         <div className="destination-suggestions">
                             {suggestions.map((destination) => (
-                                <div key={destination._id}>
+                                <div key={getDestinationKey(destination)}>
                                     {destination.name}, {destination.country}
                                 </div>
                             ))}
@@ -143,7 +146,7 @@ function DestinationSearchComponent() {
                             <h3>Destinations Near You</h3>
 
                             {nearbyDestinations.map((destination) => (
-                                <div key={destination._id}>
+                                <div key={getDestinationKey(destination)}>
                                     <h4>{destination.name}</h4>
                                     <p>{destination.country}</p>
                                 </div>
