@@ -32,7 +32,6 @@ const reviewSchema = new mongoose.Schema(
     { timestamps: true }
 );
 
-// Prevent a user from reviewing the same hotel more than once
 reviewSchema.index(
     { user: 1, hotel: 1 },
     { unique: true }

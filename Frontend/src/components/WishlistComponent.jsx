@@ -46,7 +46,7 @@ function WishlistComponent() {
                 throw new Error(data.message || 'Could not load wishlist.')
             }
 
-            setWishlist(data.wishlist || [])
+            setWishlist(data.savedDestinations || [])
         } catch (error) {
             setMessage(error.message)
         } finally {
@@ -66,14 +66,17 @@ function WishlistComponent() {
         }
 
         try {
-            const response = await fetch('http://localhost:5000/api/wishlist', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    Authorization: `Bearer ${token}`
-                },
-                body: JSON.stringify({ destinationId })
-            })
+            const response = await fetch(
+                'http://localhost:5000/api/wishlist/destinations',
+                {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Authorization: `Bearer ${token}`
+                    },
+                    body: JSON.stringify({ destinationId })
+                }
+            )
 
             const data = await response.json()
 
@@ -88,10 +91,10 @@ function WishlistComponent() {
         }
     }
 
-    const removeFromWishlist = async (id) => {
+    const removeFromWishlist = async (destinationId) => {
         try {
             const response = await fetch(
-                `http://localhost:5000/api/wishlist/${id}`,
+                `http://localhost:5000/api/wishlist/destinations/${destinationId}`,
                 {
                     method: 'DELETE',
                     headers: {
@@ -114,7 +117,7 @@ function WishlistComponent() {
     }
 
     const savedDestinationIds = wishlist.map(
-        (item) => item.destination?._id
+        (destination) => destination._id
     )
 
     return (
@@ -154,12 +157,14 @@ function WishlistComponent() {
                     <p>You have no saved destinations.</p>
                 )}
 
-                {wishlist.map((item) => (
-                    <div className="wishlist-card" key={item._id}>
-                        <h4>{item.destination?.name}</h4>
-                        <p>{item.destination?.country}</p>
+                {!loading && wishlist.map((destination) => (
+                    <div className="wishlist-card" key={destination._id}>
+                        <h4>{destination.name}</h4>
+                        <p>{destination.country}</p>
 
-                        <button onClick={() => removeFromWishlist(item._id)}>
+                        <button
+                            onClick={() => removeFromWishlist(destination._id)}
+                        >
                             Remove
                         </button>
                     </div>

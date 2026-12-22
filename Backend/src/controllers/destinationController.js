@@ -163,7 +163,7 @@ export const updateDestination = async (req, res) => {
             });
         }
 
-        res.status(200).json({
+        res.status(500).json({
             message: "Destination updated successfully",
             destination
         });
@@ -174,7 +174,6 @@ export const updateDestination = async (req, res) => {
     }
 };
 
-// DELETE DESTINATION (Admin)
 export const deleteDestination = async (req, res) => {
     try {
         const destination = await DestinationModel.findByIdAndDelete(
