@@ -1,0 +1,66 @@
+.wishlist-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 80px auto;
+}
+
+.wishlist-section h2 {
+    text-align: center;
+    color: #172b4d;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.wishlist-section h3 {
+    color: #172b4d;
+    margin-bottom: 20px;
+}
+
+.wishlist-destinations,
+.wishlist-saved {
+    margin-top: 35px;
+}
+
+.wishlist-card {
+    padding: 22px;
+    margin-bottom: 15px;
+    border: 1px solid #e5e4e7;
+    border-radius: 10px;
+    background: #f7f9fc;
+}
+
+.wishlist-card h4 {
+    color: #172b4d;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.wishlist-card p {
+    color: #52627a;
+    margin-bottom: 12px;
+}
+
+.wishlist-card button {
+    padding: 10px 18px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.wishlist-card button:hover {
+    background: #125487;
+}
+
+.wishlist-card button:disabled {
+    background: #8b9aab;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .wishlist-section h2 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,121 @@
+.itinerary-section {
+    width: 90%;
+    max-width: 900px;
+    margin: 80px auto;
+}
+
+.itinerary-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.itinerary-heading p {
+    color: #1769aa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.itinerary-heading h2 {
+    color: #172b4d;
+    font-size: 32px;
+}
+
+.itinerary-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #e5e4e7;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(23, 43, 77, 0.08);
+}
+
+.itinerary-form label {
+    display: block;
+    color: #172b4d;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.itinerary-form input,
+.itinerary-form select,
+.itinerary-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5dce5;
+    border-radius: 7px;
+    outline: none;
+}
+
+.itinerary-form input:focus,
+.itinerary-form select:focus,
+.itinerary-form textarea:focus {
+    border-color: #1769aa;
+}
+
+.itinerary-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.activities-heading {
+    border-bottom: 1px solid #e5e4e7;
+    padding-bottom: 12px;
+}
+
+.activities-heading h3 {
+    color: #172b4d;
+    font-size: 21px;
+}
+
+.activity-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background: #f7f9fc;
+    border-radius: 9px;
+}
+
+.activity-form h4 {
+    color: #1769aa;
+    margin-bottom: 8px;
+}
+
+.itinerary-form button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #1769aa;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.itinerary-form button:hover {
+    background: #125487;
+}
+
+.itinerary-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.itinerary-form p {
+    color: #172b4d;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .itinerary-heading h2 {
+        font-size: 26px;
+    }
+
+    .itinerary-form {
+        padding: 20px;
+    }
+}

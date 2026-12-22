@@ -1,0 +1,52 @@
+.nearby-destinations {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 35px;
+    background: #eaf4fc;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.nearby-destinations h2 {
+    color: #172b4d;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.nearby-destinations>p {
+    color: #52627a;
+    margin-bottom: 22px;
+}
+
+.nearby-destinations button {
+    padding: 12px 25px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.nearby-destinations button:hover {
+    background: #125487;
+}
+
+.nearby-destinations h3 {
+    color: #172b4d;
+    margin-top: 20px;
+}
+
+.nearby-destinations div {
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .nearby-destinations {
+        padding: 25px 15px;
+    }
+
+    .nearby-destinations h2 {
+        font-size: 25px;
+    }
+}

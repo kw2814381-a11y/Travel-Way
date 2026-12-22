@@ -1,0 +1,16 @@
+{
+    "home": "الرئيسية",
+    "destinations": "الوجهات",
+    "hotels": "الفنادق",
+    "bookings": "حجوزاتي",
+    "wishlist": "المفضلة",
+    "notifications": "الإشعارات",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "search": "بحث",
+    "adminDashboard": "لوحة تحكم المسؤول",
+    "totalBookings": "إجمالي الحجوزات",
+    "activeBookings": "الحجوزات النشطة",
+    "totalRevenue": "إجمالي الإيرادات"
+}

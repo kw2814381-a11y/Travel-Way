@@ -1,0 +1,63 @@
+.itinerary-pdf-section {
+    width: 90%;
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 30px;
+    border: 1px solid #e5e4e7;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(23, 43, 77, 0.08);
+}
+
+.itinerary-pdf-section h2 {
+    color: #172b4d;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.itinerary-pdf-section label {
+    display: block;
+    color: #172b4d;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.itinerary-pdf-section select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5dce5;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+.itinerary-pdf-section button {
+    width: 100%;
+    padding: 12px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.itinerary-pdf-section button:hover {
+    background: #125487;
+}
+
+.itinerary-pdf-section button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.itinerary-pdf-section p {
+    margin-top: 18px;
+    color: #52627a;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .itinerary-pdf-section h2 {
+        font-size: 24px;
+    }
+}

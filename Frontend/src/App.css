@@ -1,0 +1,53 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #172b4d;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  font-size: 16px;
+  color: #52627a;
+  line-height: 1.6;
+}
+
+.primary-button {
+  background-color: #1769aa;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.primary-button:hover {
+  background-color: #125487;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 92%;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+}

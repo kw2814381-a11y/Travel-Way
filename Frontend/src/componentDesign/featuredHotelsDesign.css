@@ -1,0 +1,79 @@
+.featured-hotels {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+}
+
+.hotels-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.hotels-heading p {
+    color: #1769aa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hotels-heading h2 {
+    color: #172b4d;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hotels-heading span {
+    color: #52627a;
+    font-size: 16px;
+}
+
+.hotel-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.hotel-card {
+    overflow: hidden;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(23, 43, 77, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.hotel-card:hover {
+    transform: translateY(-7px);
+}
+
+.hotel-card-info {
+    padding: 25px;
+}
+
+.hotel-card-info h3 {
+    color: #172b4d;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.hotel-card-info p {
+    color: #52627a;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.hotel-card-info h4 {
+    color: #1769aa;
+    font-size: 18px;
+    margin-top: 18px;
+}
+
+@media (max-width: 768px) {
+    .hotel-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hotels-heading h2 {
+        font-size: 27px;
+    }
+}

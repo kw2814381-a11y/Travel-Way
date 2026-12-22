@@ -1,0 +1,16 @@
+{
+    "home": "Home",
+    "destinations": "Destinations",
+    "hotels": "Hotels",
+    "bookings": "My Bookings",
+    "wishlist": "Wishlist",
+    "notifications": "Notifications",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "search": "Search",
+    "adminDashboard": "Admin Dashboard",
+    "totalBookings": "Total Bookings",
+    "activeBookings": "Active Bookings",
+    "totalRevenue": "Total Revenue"
+}
