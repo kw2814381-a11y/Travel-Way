@@ -1,7 +1,6 @@
 import jwt from "jsonwebtoken";
 import UserModel from "../models/userModel.js";
 
-// Protect routes
 export const protect = async (req, res, next) => {
     try {
         const authHeader = req.headers.authorization;
